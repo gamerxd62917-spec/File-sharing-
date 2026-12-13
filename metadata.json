@@ -1,0 +1,6 @@
+{
+  "name": "SharePizza",
+  "description": "Secure peer-to-peer encrypted file sharing platform with QR codes, folder transfers, and end-to-end AES-256-GCM encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

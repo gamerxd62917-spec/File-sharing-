@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="qr_exports"
+        path="qr/" />
+    <files-path
+        name="received_files"
+        path="received/" />
+    <external-path
+        name="downloads"
+        path="Download/SharePizza/" />
+</paths>
