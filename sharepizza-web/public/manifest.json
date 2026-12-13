@@ -1,0 +1,10 @@
+{
+  "name": "SharePizza — Secure Global P2P File Sharing",
+  "short_name": "SharePizza",
+  "description": "Fast, private and encrypted peer-to-peer file transfers. No account required.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#101014",
+  "icons": []
+}

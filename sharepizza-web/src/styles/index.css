@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html.dark body {
+    background-color: #101014;
+    color: #f8fafc;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(139, 92, 246, 0.16), transparent 42%),
+      radial-gradient(circle at 88% 22%, rgba(56, 189, 248, 0.13), transparent 40%),
+      radial-gradient(circle at 50% 92%, rgba(251, 146, 60, 0.10), transparent 44%);
+    background-attachment: fixed;
+  }
+
+  html:not(.dark) body {
+    background-color: #f5f6fa;
+    color: #11131d;
+  }
+}
+
+.glass-card {
+  @apply rounded-3xl border border-white/10 bg-[#171720]/80 backdrop-blur-xl shadow-xl;
+}
+
+html:not(.dark) .glass-card {
+  @apply border-slate-200 bg-white/90 shadow-lg;
+}
+
+.btn-gradient {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3.5 font-semibold text-white
+    bg-gradient-to-r from-[#8B5CF6] via-[#38BDF8] to-[#FB923C]
+    hover:brightness-110 active:scale-[0.99] transition-all disabled:opacity-45 disabled:pointer-events-none;
+}
